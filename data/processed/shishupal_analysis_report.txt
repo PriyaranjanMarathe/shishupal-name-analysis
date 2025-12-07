@@ -1,0 +1,95 @@
+====================================================================================================
+SHISHUPAL NAME FREQUENCY ANALYSIS - INDIA
+====================================================================================================
+
+BACKGROUND:
+----------------------------------------------------------------------------------------------------
+This analysis examines the frequency of the name 'Shishupal' across Indian states.
+Inspiration: A postman from Pomburpa village, Goa, whose parents wanted to name him
+'Yashapal' but it was mistakenly registered as 'Shishupal'. Due to the difficulty of
+changing names in India, the name stuck.
+
+MYTHOLOGICAL CONTEXT:
+----------------------------------------------------------------------------------------------------
+Shishupala (शिशुपाल) means 'protector of children' in Sanskrit. In Hindu mythology,
+Shishupala was the king of Chedi who was killed by Krishna after insulting him 101 times
+at Yudhishthira's Rajasuya ceremony. The negative association from this mythology may
+explain why the name is uncommon in modern India.
+
+KEY FINDINGS:
+====================================================================================================
+
+1. SHISHUPAL AS A SURNAME
+----------------------------------------------------------------------------------------------------
+   Total: 880 people in India
+   Frequency: 1 in 871,665 people
+   Source: Forebears.io
+
+   Geographic Distribution:
+   - Maharashtra                 784 people ( 89.1%)
+   - Madhya Pradesh               44 people (  5.0%)
+   - Bihar                        17 people (  1.9%)
+   - Karnataka                    10 people (  1.1%)
+   - Gujarat                       8 people (  0.9%)
+   - Uttar Pradesh                 7 people (  0.8%)
+   - Goa                           5 people (  0.6%)
+   - Others                        5 people (  0.6%)
+
+   KEY INSIGHT: Heavily concentrated in Maharashtra (89%), suggesting regional
+                clustering possibly due to family lineages.
+
+2. SHISHUPAL AS A FIRST/GIVEN NAME
+----------------------------------------------------------------------------------------------------
+   Total: ~29,384 people in India
+   Frequency: 21 per 1 million people
+   Source: Babynology (21 per 1 million)
+
+   Top 10 States:
+   - Uttar Pradesh              4,864 people
+   - Maharashtra                2,736 people
+   - Bihar                      2,534 people
+   - West Bengal                2,222 people
+   - Madhya Pradesh             1,768 people
+   - Tamil Nadu                 1,756 people
+   - Rajasthan                  1,668 people
+   - Karnataka                  1,487 people
+   - Gujarat                    1,471 people
+   - Andhra Pradesh             1,202 people
+
+   KEY INSIGHT: Distribution follows population density, with no particular regional
+                preference. The name remains rare across all states.
+
+3. COMPARISON: SHISHUPAL vs YASHAPAL (THE INTENDED NAME)
+----------------------------------------------------------------------------------------------------
+   Shishupal: ~29,384 people
+   Yashapal:  ~440,760 people
+   Ratio:     Yashapal is ~15x more common than Shishupal
+
+   KEY INSIGHT: The name registration error resulted in the postman having a name
+                that is 15 times rarer than what his parents intended!
+
+4. GOA-SPECIFIC FINDINGS
+----------------------------------------------------------------------------------------------------
+   Shishupal as surname in Goa:    5 people
+   Shishupal as first name in Goa: 35 people
+   Total Shishupal in Goa:         ~40 people
+
+   The postman from Pomburpa village is among a very small group of people
+   in Goa with this uncommon name!
+
+CONCLUSION:
+====================================================================================================
+Shishupal is indeed a rare name in India, both as a surname and first name.
+The mythological association with a villain in the Mahabharata likely contributes
+to its unpopularity. The story of the Goan postman's name registration error is
+particularly unfortunate, as he ended up with a name that is:
+  1. 15 times rarer than the intended name (Yashapal)
+  2. Associated with a negative character from Hindu mythology
+  3. Difficult to change due to bureaucratic challenges in India
+
+DATA SOURCES:
+----------------------------------------------------------------------------------------------------
+- Forebears.io: Surname statistics
+- Babynology: First name frequency research
+- Wikipedia: Mythological context and meaning
+====================================================================================================
